@@ -54,7 +54,6 @@ Complexity is **O(n log n)** time and **O(n)** space overall, dominated by the s
 ## Repository layout
 
 ```
-DAA/
 ├── main.cpp            # I/O and the pipeline
 ├── geometry.h/.cpp     # Point, cross product, signed area, vertex classification
 ├── sweep.h/.cpp        # Sweep line: monotone decomposition, bridges
@@ -78,7 +77,6 @@ DAA/
 **One command (build, run, plot):**
 
 ```bash
-cd DAA
 ./run.sh tc1/in3.txt                # input file, optional 2nd arg: output path
 ```
 
