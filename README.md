@@ -66,7 +66,7 @@ DAA/
 ├── run.sh              # Build + run + plot in one go
 ├── tc1/                # Sample inputs (in1.txt … in12.txt)
 ├── output/             # Results: output.txt, data.json, tc*_plot.png
-└── A2.pdf              # Full written report
+└── Report.pdf              # Full written report
 ```
 
 ---
