@@ -1,8 +1,5 @@
 # Art Gallery Problem: Triangulation & Guard Placement
 
-CS 218 (Design and Analysis of Algorithms), Assignment 2
-**Sushanth Paramaradhyula (24b0950) · Sai Vivek Donthula (24b0976)**
-
 Given a gallery floor plan, meaning a polygon with holes, this program:
 
 1. **Triangulates** the walkable area into triangles whose corners are exactly the input vertices.
@@ -144,4 +141,4 @@ Besides the 12 sample files in `tc1/`, we cross-checked the output with an indep
 
 ## Report
 
-The full write-up (data structures, event handling, correctness arguments, complexity table) is in [`A2.pdf`](DAA/A2.pdf).
+The full write-up (data structures, event handling, correctness arguments, complexity table) is in [`Report.pdf`](Art-Gallery-Problem/Report.pdf)
