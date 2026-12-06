@@ -63,7 +63,7 @@ Complexity is **O(n log n)** time and **O(n)** space overall, dominated by the s
 ├── vis.py              # Matplotlib visualiser (reads output/data.json)
 ├── Makefile            # `make` builds ./app
 ├── run.sh              # Build + run + plot in one go
-├── tc1/                # Sample inputs (in1.txt … in12.txt)
+├── tc1/                # Sample inputs (in1.txt … in8.txt)
 ├── output/             # Results: output.txt, data.json, tc*_plot.png
 └── Report.pdf          # Full written report
 ```
