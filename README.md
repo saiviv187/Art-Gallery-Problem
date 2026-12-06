@@ -65,7 +65,7 @@ Complexity is **O(n log n)** time and **O(n)** space overall, dominated by the s
 ├── run.sh              # Build + run + plot in one go
 ├── tc1/                # Sample inputs (in1.txt … in12.txt)
 ├── output/             # Results: output.txt, data.json, tc*_plot.png
-└── Report.pdf              # Full written report
+└── Report.pdf          # Full written report
 ```
 
 ---
