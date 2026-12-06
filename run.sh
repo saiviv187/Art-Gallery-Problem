@@ -2,7 +2,7 @@
 
 INPUT_FILE="${1:-input.txt}"
 OUTPUT_FILE="${2:-output/output.txt}"
-BIN_NAME="A2"
+BIN_NAME="app"
 
 if [[ ! -f "$INPUT_FILE" ]]; then
     echo "Input file not found: $INPUT_FILE" >&2
