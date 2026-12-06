@@ -89,7 +89,7 @@ python3 vis.py                      # draws plots from output/data.json
 ```
 
 > `run.sh` defaults to `input.txt` and writes to `output/output.txt`.
-> If you get a `\r` error on Linux/macOS, the files have Windows line endings, so run `dos2unix run.sh`.
+ 
 
 ---
 
