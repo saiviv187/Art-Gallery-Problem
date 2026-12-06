@@ -129,7 +129,7 @@ Plots are saved as `output/tc*_plot.png`, and `output/data.json` holds the raw d
 
 ## Testing notes
 
-Besides the 12 sample files in `tc1/`, we cross-checked the output with an independent validator. It checks that the triangle areas sum to the polygon area minus the holes, that the triangle count is `n + 2h − 2`, that every triangle lies inside the gallery with no crossing edges, that every triangle has a guard, and that the guard count is at most `⌊(n+2h)/3⌋`. All samples and roughly 1000 random polygons (with and without holes) passed, apart from the limitations below.
+Besides the 8 sample files in `tc1/`, we cross-checked the output with an independent validator. It checks that the triangle areas sum to the polygon area minus the holes, that the triangle count is `n + 2h − 2`, that every triangle lies inside the gallery with no crossing edges, that every triangle has a guard, and that the guard count is at most `⌊(n+2h)/3⌋`. All samples and roughly 1000 random polygons (with and without holes) passed, apart from the limitations below.
 
 ## Known limitations
 
