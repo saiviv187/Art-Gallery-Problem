@@ -141,4 +141,4 @@ Besides the 12 sample files in `tc1/`, we cross-checked the output with an indep
 
 ## Report
 
-The full write-up (data structures, event handling, correctness arguments, complexity table) is in [`Report.pdf`](Art-Gallery-Problem/Report.pdf)
+The full write-up (data structures, event handling, correctness arguments, complexity table) is in [`Report.pdf`](Report.pdf)
